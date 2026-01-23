@@ -1,7 +1,5 @@
-Friedman R Package — Final Project (LIS4370)
+Friedman R Package — Final Project 
 ================
-
-# Friedman R Package — Final Project
 
 The **Friedman** package is a small, beginner-friendly R package I
 created for my final project in LIS4370. The purpose of the package is
